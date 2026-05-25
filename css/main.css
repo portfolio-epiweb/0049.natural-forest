@@ -107,6 +107,7 @@ body {
 
 .hero-content span {
    display: block;
+   padding-top: 30px;
 }
 
 .hero-content__description {
